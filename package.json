@@ -1,0 +1,27 @@
+{
+  "name": "xtikapi-wechat-rss",
+  "version": "0.1.0",
+  "description": "Turn any WeChat Official Account (微信公众号) into clean RSS 2.0, Atom, JSON, or Markdown feeds with zero cookies, zero Playwright, and zero account bans — powered by XTikAPI.",
+  "type": "module",
+  "bin": {
+    "wechat-rss": "./bin/wechat-rss.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "wechat",
+    "wechat-rss",
+    "wechat-mp",
+    "weixin",
+    "rss",
+    "atom",
+    "wewe-rss-alternative",
+    "we-mp-rss-alternative",
+    "xtikapi"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
